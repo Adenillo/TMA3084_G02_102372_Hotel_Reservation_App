@@ -1,18 +1,29 @@
-[![Flutter CI](https://github.com/Adenillo/TMA3084_G02_102372_Hotel_Reservation_App/actions/workflows/flutter-ci.yml/badge.svg?branch=feature/visual-redesign)](https://github.com/Adenillo/TMA3084_G02_102372_Hotel_Reservation_App/actions/workflows/flutter-ci.yml)
-# tma3084_g02_102372_hotel_reservation_app
+[![Flutter CI](https://github.com/Adenillo/TMA3084_G02_102372_Hotel_Reservation_App/actions/workflows/flutter-ci.yml/badge.svg?branch=main)](https://github.com/Adenillo/TMA3084_G02_102372_Hotel_Reservation_App/actions/workflows/flutter-ci.yml)
 
-A new Flutter project.
+# CozyStay Hotel Reservation App
+
+A Flutter-based hotel reservation prototype developed for TMA3084 Software Engineering Lab 06.
+
+## Features
+
+- Hotel reservation form
+- Guest information validation
+- Check-in and check-out date selection
+- Room listing with Standard and Deluxe options
+- Pink-themed user interface
+- Animated interface elements
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. Clone the repository.
+2. Run `flutter pub get`.
+3. Run `flutter run -d chrome`.
 
-A few resources to get you started if this is your first Flutter project:
+## Testing
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Run the following commands:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter analyze
+flutter test
+flutter test --coverage
