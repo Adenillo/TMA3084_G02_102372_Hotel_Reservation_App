@@ -1,3 +1,4 @@
+[![Flutter CI](https://github.com/Adenillo/TMA3084_G02_102372_Hotel_Reservation_App/actions/workflows/flutter-ci.yml/badge.svg?branch=feature/visual-redesign)](https://github.com/Adenillo/TMA3084_G02_102372_Hotel_Reservation_App/actions/workflows/flutter-ci.yml)
 # tma3084_g02_102372_hotel_reservation_app
 
 A new Flutter project.
